@@ -1,7 +1,10 @@
 {
   "name": "dsh-agents-editor",
   "version": "1.0.0",
-  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amd47802574/dsh-agents-editor.git"
+  },
   "type": "module",
   "description": "全局规则编辑器 — 在设置里直接查看和编辑宿主全局规则文件 ~/.dsh/AGENTS.md，带自动备份、外部修改冲突检测与一键恢复。",
   "main": "./host.js",
